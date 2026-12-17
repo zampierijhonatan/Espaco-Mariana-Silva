@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariana Silva Estética | Amparo, SP</title>
+<meta name="description" content="Massagens, cílios, cuidados faciais e corporais no Centro de Amparo. Escolha seus cuidados e envie o pedido pelo WhatsApp.">
+<!-- Modelo de demonstração: fora das buscas até a Mariana aprovar. Remover esta linha ao publicar de verdade. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3E2A22">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cafe:#3E2A22; --cafe-2:#523A2F; --cobre:#B67D58; --cobre-claro:#E6BC98;
+  --areia:#E9D6C1; --leite:#FFFDFA; --tinta:#2E201A; --fumo:#6B564A; --folha:#2F5140; --linha:#D5BDA4;
+  --titulo:"Marcellus",Georgia,serif; --texto:"Figtree",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--leite);color:var(--tinta);font:400 1.0625rem/1.6 var(--texto)}
+h1,h2,h3,p,ul,dl,dd,fieldset{margin:0;padding:0}
+ul{list-style:none} fieldset{border:0;min-width:0}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;line-height:1.14;text-wrap:balance}
+h2{font-size:clamp(1.9rem,1.3rem + 2.6vw,3rem)}
+a{color:inherit} button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--cobre);outline-offset:3px}
+.faixa{max-width:1120px;margin-inline:auto;padding-inline:22px}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 24px;border:0;border-radius:4px;font-weight:600;text-decoration:none;cursor:pointer}
+.bt-claro{background:var(--cobre-claro);color:var(--tinta)} .bt-claro:hover{background:#F0CDAE}
+.bt-folha{background:var(--folha);color:#fff} .bt-folha:hover{background:#264436}
+.bt-linha{box-shadow:inset 0 0 0 1.5px currentColor}
+.wa{width:22px;height:22px;flex:none}
+
+/* Topo */
+.topo{position:sticky;top:0;z-index:20;background:var(--cafe);color:var(--leite)}
+.topo .faixa{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.marca{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:var(--titulo);font-size:1.12rem;line-height:1.1}
+.mark{width:44px;flex:none} .mark path{fill:none;stroke:var(--cobre-claro);stroke-width:13}
+.topo nav{display:none;gap:30px} .topo nav a{text-decoration:none} .topo nav a:hover{color:var(--cobre-claro)}
+.agora{font-size:.9rem;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.agora::before{content:"";width:9px;height:9px;border-radius:50%;background:#C9A58A}
+.agora.aberto::before{background:#8FCB9F}
+
+/* Abertura */
+.abre{background:var(--cafe);color:var(--leite);position:relative;overflow:hidden}
+.abre .faixa{position:relative;padding-top:44px;min-height:min(730px,calc(100svh - 64px));display:flex;flex-direction:column}
+.abre h1{font-size:clamp(2.6rem,1.5rem + 5.4vw,5.1rem);line-height:1.04;max-width:11.5em;letter-spacing:-.012em}
+.abre p{margin-top:20px;max-width:34em;color:#EBDCCF;font-size:1.12rem}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.flor{display:block;width:min(150%,1000px);margin:36px 0 0;align-self:center;margin-top:auto;padding-top:30px}
+.flor path{stroke:var(--cobre);stroke-width:1.6;transform:rotate(var(--a))}
+.flor .p1{fill:#4A3229} .flor .p2{fill:#5F4134;stroke:#C98F69} .flor .p3{fill:#7C543F;stroke:var(--cobre-claro)}
+@media (prefers-reduced-motion:no-preference){
+  .flor path{animation:abrir 1.5s cubic-bezier(.2,.75,.2,1) var(--d) both}
+  @keyframes abrir{from{transform:rotate(0deg) scale(.55);opacity:0}}
+}
+
+/* Monte seu atendimento */
+.monte{background:var(--areia);padding-block:68px 76px}
+.monte .intro{max-width:36em;margin-top:14px;color:#513D32}
+.mesa{display:grid;gap:30px;margin-top:32px}
+.abas{display:flex;flex-wrap:wrap;gap:8px}
+.abas button{border:0;background:transparent;box-shadow:inset 0 0 0 1.5px #B4957A;border-radius:99px;padding:10px 18px;min-height:46px;font-weight:500;cursor:pointer}
+.abas button[aria-selected=true]{background:var(--cafe);color:var(--leite);box-shadow:none}
+.abas i{font-style:normal;font-weight:600;margin-left:7px;color:#7A4A2A} .abas i:empty{display:none} .abas [aria-selected=true] i{color:var(--cobre-claro)}
+.lista{margin-top:16px;border-top:1px solid #C9AB8F}
+.lista label{display:grid;grid-template-columns:1fr 30px;gap:14px;align-items:center;padding:15px 2px;border-bottom:1px solid #C9AB8F;cursor:pointer}
+.lista b{display:block;font:400 1.28rem/1.25 var(--titulo)} .lista small{display:block;font-size:.97rem;color:#5E483B;line-height:1.45;margin-top:3px}
+.lista input,.quando input{position:absolute;opacity:0;pointer-events:none}
+.caixa{width:30px;height:30px;border-radius:50%;box-shadow:inset 0 0 0 1.5px #8A6A52;display:grid;place-items:center}
+.caixa::after{content:"";width:13px;height:13px;background:linear-gradient(#6B4B38,#6B4B38) center/100% 2px no-repeat,linear-gradient(#6B4B38,#6B4B38) center/2px 100% no-repeat}
+input:checked~.caixa{background:var(--folha);box-shadow:none}
+input:checked~.caixa::after{width:12px;height:7px;background:none;border:solid #fff;border-width:0 0 2.5px 2.5px;transform:translateY(-2px) rotate(-45deg)}
+.lista label:has(:focus-visible),.quando label:has(:focus-visible){outline:3px solid var(--cobre);outline-offset:2px}
+.pedido{background:var(--leite);padding:24px 22px;border-radius:4px;scroll-margin-top:80px;align-self:start}
+.pedido h3{font-size:1.5rem}
+.quando{margin-top:18px} .quando legend{font-weight:600;padding:0;margin-bottom:9px}
+.quando div{display:flex;flex-wrap:wrap;gap:8px}
+.quando span{display:block;padding:9px 15px;border-radius:99px;box-shadow:inset 0 0 0 1.5px var(--linha);cursor:pointer}
+.quando input:checked+span{background:var(--cafe);color:var(--leite);box-shadow:none}
+.msg{margin-top:20px;background:#E3EEDD;border-radius:14px 14px 3px 14px;padding:14px 16px;white-space:pre-line;font-size:1rem;line-height:1.5;overflow-wrap:anywhere}
+.pedido .bt{width:100%;margin-top:16px}
+.pedido .obs{font-size:.94rem;color:var(--fumo);margin-top:12px}
+.barra{position:fixed;inset:auto 0 0;z-index:30;background:var(--cafe);color:var(--leite);display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 18px calc(11px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .28s,visibility .28s}
+.barra.vis{transform:none;visibility:visible} .barra .bt{min-height:46px;padding:9px 18px}
+
+/* Horários */
+.hora{padding-block:72px}
+.hora .faixa{display:grid;gap:30px}
+.hora p{margin-top:14px;color:var(--fumo);max-width:30em}
+.dias{display:grid;gap:11px}
+.dias li{display:grid;grid-template-columns:5.2em 1fr;gap:2px 12px;align-items:center}
+.trilho{height:26px;background:#F0E4D6;border-radius:3px;position:relative;overflow:hidden}
+.trilho i{position:absolute;inset:0 auto 0 0;background:var(--cobre)}
+.dias em{font-style:normal;grid-column:2;font-size:.95rem;color:var(--fumo)}
+.dias .hoje{font-weight:600} .dias .hoje i{background:var(--cafe)} .dias .hoje em{color:var(--tinta)}
+
+/* Espaço */
+.lugar{background:var(--cafe);color:var(--leite);padding-block:68px}
+.fotos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+.fotos div{background:var(--cafe-2);min-height:150px;display:flex;align-items:flex-end;padding:16px;border-radius:3px;color:#EBDCCF;position:relative;overflow:hidden;line-height:1.35}
+.fotos div:first-child{grid-column:1/-1;min-height:220px}
+.fotos .mark{position:absolute;right:-24px;top:18px;width:200px;opacity:.28} .fotos .mark path{stroke-width:5}
+.fotos div+div .mark{width:120px;right:-14px;top:14px}
+.fotos span{position:relative}
+
+/* Antes de vir */
+.antes{padding-block:72px}
+.antes dl{margin-top:26px;display:grid;gap:24px}
+.antes dt{font:400 1.3rem/1.25 var(--titulo)} .antes dd{margin-top:6px;color:var(--fumo);max-width:34em}
+
+/* Onde fica */
+.onde{background:var(--areia);padding-block:68px}
+.onde .faixa{display:grid;gap:28px}
+.onde address{font-style:normal;font-size:1.15rem;margin-top:16px}
+.onde .nota{margin-top:14px}
+.onde iframe{width:100%;height:300px;border:0;display:block;border-radius:4px;background:#DCC5AC}
+footer{background:var(--cafe);color:#EBDCCF;padding-block:34px 100px;font-size:.96rem}
+footer .marca{color:var(--leite);margin-bottom:18px} footer p{max-width:46em}
+
+@media (min-width:860px){
+  .topo nav{display:flex}
+  .mesa{grid-template-columns:1.35fr 1fr;gap:56px} .pedido{position:sticky;top:88px;padding:28px}
+  .barra{display:none}
+  .dias li{grid-template-columns:5.2em 1fr 6.5em} .dias em{grid-column:3}
+  .abre .faixa{padding-top:68px;min-height:min(820px,calc(100svh - 64px))}
+  .flor{width:880px}
+  .hora .faixa,.onde .faixa{grid-template-columns:1fr 1.25fr;gap:64px;align-items:center}
+  .fotos{grid-template-columns:1.7fr 1fr 1fr} .fotos div,.fotos div:first-child{grid-column:auto;min-height:300px}
+  .antes dl{grid-template-columns:1fr 1fr;gap:34px 64px} .onde iframe{height:380px}
+  footer{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.barra{transition:none}}
+</style>
+</head>
+<body>
+<header class="topo"><div class="faixa">
+  <a class="marca" href="#inicio"><svg class="mark" viewBox="0 0 640 330" aria-hidden="true"><g transform="translate(320 315)"><path transform="rotate(-84)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(-56)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(-28)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(0)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(28)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(56)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(84)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/></g></svg><span>Mariana Silva<br>Estética</span></a>
+  <nav aria-label="Principal"><a href="#cuidados">Cuidados</a><a href="#horarios">Horários</a><a href="#espaco">Espaço</a><a href="#onde">Onde fica</a></nav>
+  <span class="agora" id="agora"></span>
+</div></header>
+
+<main>
+<section class="abre" id="inicio"><div class="faixa">
+  <h1>Cuidado que começa quando você se escuta.</h1>
+  <p>Massagens, cílios, pele e corpo no Centro de Amparo. Escolha o que você quer cuidar e mande o pedido pronto pelo WhatsApp.</p>
+  <div class="acoes">
+    <a class="bt bt-claro" href="#cuidados">Escolher meus cuidados</a>
+    <a class="bt bt-linha js-wa" href="https://wa.me/5519997887606"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.800 6.800 0 0 1-3.400-3c-.2-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200c0 1.300.9 2.500 1.100 2.700s1.900 2.900 4.500 4c1.700.7 2.300.8 3.100.6.5-.1 1.500-.6 1.700-1.200s.2-1.100.2-1.200-.3-.2-.5-.3Z"/></svg>Falar com a Mary</a>
+  </div>
+  <svg class="flor" viewBox="0 0 640 318" aria-hidden="true"><g transform="translate(320 318)"><path class="p1" style="--a:-84deg;--d:420ms" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path class="p1" style="--a:84deg;--d:420ms" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path class="p1" style="--a:-63deg;--d:315ms" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path class="p1" style="--a:63deg;--d:315ms" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path class="p1" style="--a:-42deg;--d:210ms" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path class="p1" style="--a:42deg;--d:210ms" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path class="p1" style="--a:-21deg;--d:105ms" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path class="p1" style="--a:21deg;--d:105ms" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path class="p1" style="--a:0deg;--d:0ms" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path class="p2" style="--a:-73deg;--d:485ms" d="M0 0C-56 -80 -46 -170 0 -236C46 -170 56 -80 0 0Z"/><path class="p2" style="--a:73deg;--d:485ms" d="M0 0C-56 -80 -46 -170 0 -236C46 -170 56 -80 0 0Z"/><path class="p2" style="--a:-49deg;--d:365ms" d="M0 0C-56 -80 -46 -170 0 -236C46 -170 56 -80 0 0Z"/><path class="p2" style="--a:49deg;--d:365ms" d="M0 0C-56 -80 -46 -170 0 -236C46 -170 56 -80 0 0Z"/><path class="p2" style="--a:-25deg;--d:245ms" d="M0 0C-56 -80 -46 -170 0 -236C46 -170 56 -80 0 0Z"/><path class="p2" style="--a:25deg;--d:245ms" d="M0 0C-56 -80 -46 -170 0 -236C46 -170 56 -80 0 0Z"/><path class="p3" style="--a:-38deg;--d:430ms" d="M0 0C-46 -60 -38 -127 0 -176C38 -127 46 -60 0 0Z"/><path class="p3" style="--a:38deg;--d:430ms" d="M0 0C-46 -60 -38 -127 0 -176C38 -127 46 -60 0 0Z"/><path class="p3" style="--a:0deg;--d:240ms" d="M0 0C-46 -60 -38 -127 0 -176C38 -127 46 -60 0 0Z"/></g></svg>
+</div></section>
+
+<section class="monte" id="cuidados"><div class="faixa">
+  <h2>O que você quer cuidar hoje?</h2>
+  <p class="intro">Toque nos cuidados que te interessam. A mensagem vai se escrevendo sozinha, e a Mary confirma valor e horário na conversa.</p>
+  <div class="mesa">
+    <div>
+      <div class="abas" role="tablist" aria-label="Tipos de cuidado" id="abas"></div>
+      <div id="paineis"></div>
+    </div>
+    <div class="pedido" id="pedido">
+      <h3>Seu pedido</h3>
+      <fieldset class="quando"><legend>Quando fica melhor para você?</legend><div id="quando"></div></fieldset>
+      <p class="msg" id="msg" aria-live="polite"></p>
+      <a class="bt bt-folha" id="enviar" href="https://wa.me/5519997887606" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.800 6.800 0 0 1-3.400-3c-.2-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200c0 1.300.9 2.500 1.100 2.700s1.900 2.900 4.500 4c1.700.7 2.300.8 3.100.6.5-.1 1.500-.6 1.700-1.200s.2-1.100.2-1.200-.3-.2-.5-.3Z"/></svg>Abrir no WhatsApp</a>
+      <p class="obs">Você ainda pode editar a mensagem antes de enviar.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="hora" id="horarios"><div class="faixa">
+  <div><h2>Aberto até as&nbsp;21h, para caber depois do trabalho</h2>
+  <p>De segunda a sexta o atendimento vai das 7h30 às 21h. No sábado, até as 16h. Sempre com hora marcada.</p></div>
+  <ul class="dias" id="dias"></ul>
+</div></section>
+
+<section class="lugar" id="espaco"><div class="faixa">
+  <h2>Conheça o espaço</h2>
+  <div class="fotos">
+    <div><svg class="mark" viewBox="0 0 640 330" aria-hidden="true"><g transform="translate(320 315)"><path transform="rotate(-84)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(-56)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(-28)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(0)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(28)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(56)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(84)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/></g></svg><span>Aqui entra uma foto sua atendendo</span></div>
+    <div><svg class="mark" viewBox="0 0 640 330" aria-hidden="true"><g transform="translate(320 315)"><path transform="rotate(-84)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(-56)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(-28)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(0)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(28)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(56)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(84)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/></g></svg><span>Foto da sala</span></div>
+    <div><svg class="mark" viewBox="0 0 640 330" aria-hidden="true"><g transform="translate(320 315)"><path transform="rotate(-84)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(-56)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(-28)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(0)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(28)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(56)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(84)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/></g></svg><span>Foto de um resultado</span></div>
+  </div>
+</div></section>
+
+<section class="antes"><div class="faixa">
+  <h2>Antes de vir</h2>
+  <dl>
+    <div><dt>Precisa remarcar?</dt><dd>Avise pelo WhatsApp assim que souber, para o horário poder ir para outra pessoa.</dd></div>
+    <div><dt>Venha sem acompanhante</dt><dd>Isso preserva o conforto e a privacidade do atendimento. Se você tiver uma necessidade específica, converse antes.</dd></div>
+    <div><dt>Chegue no horário</dt><dd>Assim você aproveita o tempo inteiro. Se atrasar, mande uma mensagem para ver o que é possível.</dd></div>
+    <div><dt>Faltou sem avisar</dt><dd>A sessão é considerada realizada, porque o horário ficou reservado para você.</dd></div>
+  </dl>
+</div></section>
+
+<section class="onde" id="onde"><div class="faixa">
+  <div><h2>No Largo do Rosário</h2>
+    <address>Largo do Rosário, 147<br>Centro, Amparo, SP</address>
+    <p class="nota">Nota 4,9 no Google, com 32 avaliações. <a href="https://maps.google.com/maps?cid=684108382388020150" target="_blank" rel="noopener">Ler as avaliações</a></p>
+    <div class="acoes"><a class="bt bt-folha" href="https://www.google.com/maps/dir/?api=1&amp;destination=Largo+do+Ros%C3%A1rio%2C+147%2C+Amparo+-+SP" target="_blank" rel="noopener">Traçar rota</a>
+    <a class="bt bt-linha" href="https://www.instagram.com/marianasilvaestetica" target="_blank" rel="noopener">Ver Instagram</a></div>
+  </div>
+  <iframe title="Mapa: Largo do Rosário, 147, Amparo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Largo+do+Ros%C3%A1rio%2C+147%2C+Amparo+-+SP&amp;z=16&amp;output=embed"></iframe>
+</div></section>
+</main>
+
+<footer><div class="faixa">
+  <a class="marca" href="#inicio"><svg class="mark" viewBox="0 0 640 330" aria-hidden="true"><g transform="translate(320 315)"><path transform="rotate(-84)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(-56)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(-28)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(0)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(28)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(56)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/><path transform="rotate(84)" d="M0 0C-62 -102 -51 -216 0 -300C51 -216 62 -102 0 0Z"/></g></svg><span>Mariana Silva<br>Estética</span></a>
+  <p>Este é um modelo de demonstração criado por Jhonatan Zampieri, ainda não é o site oficial. Endereço, horários, serviços e políticas vieram do que a Mariana Silva Estética já divulga. O desenho da flor é provisório e dá lugar ao logotipo original.</p>
+</div></footer>
+
+<div class="barra" id="barra"><span id="conta"></span><a class="bt bt-claro" href="#pedido">Ver pedido</a></div>
+
+<script>
+/* ===== Para editar: número e serviços ===== */
+var WHATSAPP = "5519997887606";
+var AJUDA = "Quero ajuda para escolher";
+var CUIDADOS = [
+  { nome: "Relaxar", itens: [
+    ["Massagem relaxante", "Para soltar a tensão do corpo. Atende mulheres e homens."],
+    ["Massagem com pedras quentes", "Relaxante, com o calor das pedras."],
+    ["Drenagem linfática", "Toques leves, para a sensação de inchaço. Atende mulheres e homens."]] },
+  { nome: "Cílios", itens: [
+    [AJUDA, "Mande uma foto do seu olhar e a Mary indica o efeito."],
+    ["Volume Brasileiro"], ["Volume Russo"], ["Volume Inglês"], ["Volume Egípcio"],
+    ["Volume Híbrido"], ["Mega Volume"], ["Fox Eyes"], ["Kim Kardashian"]] },
+  { nome: "Rosto", itens: [
+    ["Limpeza de pele", "Cuidado facial ajustado à sua pele."],
+    ["Outro cuidado facial", "Conte o que te incomoda e a Mary indica o melhor."]] },
+  { nome: "Corpo", itens: [
+    ["Massagem modeladora", "Movimentos firmes, com foco no contorno."],
+    ["i-Model", "Eletroestimulação para o corpo."],
+    ["Método FATSlim", "Protocolo corporal. A Mary explica como funciona na conversa."]] },
+  { nome: "Bronze e lua", itens: [
+    ["Bronzeamento com fita", "Para a marquinha do biquíni."],
+    ["Banho de lua", "Cuidado corporal para iluminar a pele."]] }
+];
+var PERIODOS = ["De manhã", "À tarde", "À noite", "Sábado"];
+/* Domingo = 0. [abre, fecha] em horas */
+var HORARIO = { 1:[7.5,21], 2:[7.5,21], 3:[7.5,21], 4:[7.5,21], 5:[7.5,21], 6:[7.5,16] };
+/* ========================================== */
+
+var $ = function (id) { return document.getElementById(id); };
+function el(tag, attrs, html) {
+  var e = document.createElement(tag);
+  for (var k in attrs || {}) e.setAttribute(k, attrs[k]);
+  if (html != null) e.innerHTML = html;
+  return e;
+}
+
+/* Abas e listas */
+CUIDADOS.forEach(function (c, i) {
+  var aba = el("button", { type: "button", role: "tab", id: "aba" + i, "aria-controls": "painel" + i }, c.nome + "<i></i>");
+  aba.addEventListener("click", function () { abrir(i); });
+  aba.addEventListener("keydown", function (e) {
+    var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    if (d) { var n = (i + d + CUIDADOS.length) % CUIDADOS.length; abrir(n); $("aba" + n).focus(); }
+  });
+  $("abas").appendChild(aba);
+  var p = el("div", { role: "tabpanel", id: "painel" + i, "aria-labelledby": "aba" + i, "class": "lista" });
+  c.itens.forEach(function (it) {
+    var l = el("label", {}, '<span><b></b></span><input type="checkbox"><span class="caixa"></span>');
+    l.querySelector("b").textContent = it[0];
+    if (it[1]) l.firstChild.appendChild(el("small", {}, it[1]));
+    var ck = l.querySelector("input");
+    ck.value = it[0] === AJUDA ? "Cílios (quero ajuda para escolher)" : c.nome === "Cílios" ? "Cílios " + it[0] : it[0];
+    ck.addEventListener("change", atualizar);
+    p.appendChild(l);
+  });
+  $("paineis").appendChild(p);
+});
+function abrir(n) {
+  CUIDADOS.forEach(function (_, i) {
+    $("aba" + i).setAttribute("aria-selected", i === n);
+    $("aba" + i).tabIndex = i === n ? 0 : -1;
+    $("painel" + i).hidden = i !== n;
+  });
+}
+
+/* Preferência de horário */
+PERIODOS.forEach(function (p) {
+  var l = el("label", {}, '<input type="checkbox"><span>' + p + "</span>");
+  l.firstChild.value = p; l.firstChild.addEventListener("change", atualizar);
+  $("quando").appendChild(l);
+});
+
+/* Mensagem */
+function marcados(id) {
+  return [].slice.call(document.querySelectorAll("#" + id + " input:checked")).map(function (i) { return i.value; });
+}
+function atualizar() {
+  var itens = marcados("paineis"), quando = marcados("quando");
+  var t = "Oi, Mary! Vim pelo site.";
+  t += itens.length ? "\nQuero agendar:\n" + itens.map(function (s) { return "• " + s; }).join("\n") : "\nQuero saber mais sobre os atendimentos.";
+  if (quando.length) t += "\nMelhor horário: " + quando.join(" ou ").toLowerCase() + ".";
+  $("msg").textContent = t;
+  $("enviar").href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(t);
+  CUIDADOS.forEach(function (_, i) {
+    $("aba" + i).querySelector("i").textContent = $("painel" + i).querySelectorAll("input:checked").length || "";
+  });
+  $("conta").textContent = itens.length === 1 ? "1 cuidado escolhido" : itens.length + " cuidados escolhidos";
+  temItens = itens.length > 0; barra();
+}
+var temItens = false, pedidoVisivel = false;
+function barra() { $("barra").classList.toggle("vis", temItens && !pedidoVisivel); }
+if ("IntersectionObserver" in window) new IntersectionObserver(function (e) {
+  pedidoVisivel = e[e.length - 1].isIntersecting; barra();
+}, { threshold: .15 }).observe($("pedido"));
+
+document.querySelectorAll(".js-wa").forEach(function (a) {
+  a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Oi, Mary! Vim pelo site e quero saber mais sobre os atendimentos.");
+  a.target = "_blank"; a.rel = "noopener";
+});
+
+/* Horários e "aberto agora", sempre no fuso de Amparo */
+var sp = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo" }));
+var hoje = sp.getDay(), agora = sp.getHours() + sp.getMinutes() / 60;
+function h(n) { return Math.floor(n) + "h" + (n % 1 ? "30" : ""); }
+["Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado"].forEach(function (d, i) {
+  var f = HORARIO[i], li = el("li", i === hoje ? { "class": "hoje" } : {});
+  li.innerHTML = "<span>" + d + '</span><span class="trilho">' + (f ? '<i style="left:' + (f[0] - 6) / 16 * 100 + "%;width:" + (f[1] - f[0]) / 16 * 100 + '%"></i>' : "") + "</span><em>" + (f ? h(f[0]) + " às " + h(f[1]) : "Fechado") + "</em>";
+  if (i === 0) li.style.order = 7;
+  $("dias").appendChild(li);
+});
+var hj = HORARIO[hoje], aberto = hj && agora >= hj[0] && agora < hj[1];
+$("agora").textContent = aberto ? "Aberto até " + h(hj[1]) : "Fechado agora";
+$("agora").classList.toggle("aberto", !!aberto);
+
+abrir(0); atualizar();
+</script>
+</body>
+</html>
