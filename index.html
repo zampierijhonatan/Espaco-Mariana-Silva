@@ -168,9 +168,6 @@ a{color:inherit} button{font:inherit;color:inherit}
 .hora-det-faixa{font-family:var(--titulo);font-size:1.45rem;color:var(--cafe);white-space:nowrap}
 .hora-detalhe.off .hora-det-faixa{color:var(--fumo);font-size:1.2rem}
 .hora-det-desc{margin-top:8px;font-size:.9rem;color:var(--fumo);line-height:1.45}
-.hora-det-link{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:.86rem;font-weight:600;color:var(--folha);text-decoration:none;border-bottom:1px solid rgba(47,81,64,.35);padding-bottom:1px}
-.hora-det-link:hover{border-bottom-color:var(--folha)}
-.hora-det-link[hidden]{display:none}
 .hora-resumo{display:flex;flex-wrap:wrap;gap:6px 16px;padding:11px 18px;border-top:1px solid #E5D6C5;background:#F8F2EA;font-size:.8rem;color:var(--fumo)}
 .hora-resumo strong{color:var(--tinta);font-weight:600}
 
@@ -362,7 +359,6 @@ footer.rodape p{max-width:48em;line-height:1.55}
         <span class="hora-det-faixa" id="hora-det-faixa"></span>
       </div>
       <p class="hora-det-desc" id="hora-det-desc"></p>
-      <a class="hora-det-link" id="hora-det-link" href="#cuidados">Escolher cuidados para este dia →</a>
     </div>
     <div class="hora-resumo">
       <span><strong>Seg–Sex:</strong> 07h30 às 21h</span>
@@ -662,18 +658,6 @@ function selecionarDia(diaIdx) {
       : diaIdx === 6
         ? "Atendimento pela manhã e início da tarde, sempre com hora marcada."
         : "Atendimento contínuo com hora marcada — ideal para encaixar antes ou depois do trabalho.";
-
-  var link = $("hora-det-link");
-  link.hidden = !f;
-  if (f) {
-    link.textContent = "Agendar para " + nomesCurtos[diaIdx] + " →";
-    link.onclick = function () {
-      if (diaIdx === 6) {
-        var sabCheck = document.querySelector('#quando input[value="Sábado"]');
-        if (sabCheck && !sabCheck.checked) { sabCheck.checked = true; atualizar(true); }
-      }
-    };
-  }
 }
 
 siglas.forEach(function (pair) {
