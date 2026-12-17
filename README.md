@@ -24,7 +24,7 @@ Um arquivo só: `index.html`, com HTML, CSS e JavaScript juntos. Não tem framew
 | Turnos | `PERIODOS`, no `<script>` |
 | Horário de funcionamento | `HORARIO`, no `<script>`, e também nos textos da seção `#horarios` e da abertura |
 | Cores e fontes | `:root`, no começo do `<style>` |
-| Avaliações | seção `#avaliacoes`. Se mudar a quantidade, ajuste o contador inicial `01 / 02` |
+| Avaliações | seção `#avaliacoes`, cada uma em um `<article class="voz-item">` |
 | Fotos | seção `#espaco`, hoje com espaços reservados |
 
 ## Identidade visual
@@ -44,7 +44,7 @@ A base é a marca que ela já usa: flor de lótus, cobre, café e bege.
 - Faixa colorida na lateral de cartões
 - Rótulos pequenos em maiúsculas acima dos títulos
 
-A seção "Como você quer se cuidar hoje?" já segue isso e serve de referência para o resto.
+O caminho adotado é de cardápio: texto grande em Marcellus, linhas finas e espaço. A única "caixa" é o balão da mensagem.
 
 ## Como funciona o pedido
 
@@ -58,10 +58,6 @@ A cliente escolhe os serviços e o turno, e a função `atualizar()` escreve a m
 - Instagram certo: [@mary__estetica](https://www.instagram.com/mary__estetica/), com dois underlines. O perfil `marianasilvaestetica` é de outra pessoa.
 
 ## O que falta
-
-### No visual
-- [ ] Passar "Antes de vir" para o estilo da seção de cuidados (hoje são quatro cartões numerados)
-- [ ] Simplificar o painel de horários no mesmo caminho
 
 ### Antes de virar site oficial
 - [ ] Aprovação da Mariana nos serviços e textos

@@ -60,7 +60,7 @@ a{color:inherit} button{font:inherit;color:inherit}
 /* ABERTURA: ocupa 100% da primeira tela (100svh), sem vão morto acima da lótus */
 .abre{background:var(--cafe);color:var(--leite);position:relative;overflow:hidden}
 .abre .faixa{position:relative;min-height:calc(100svh - 62px);padding-top:clamp(18px,3.2svh,36px);display:flex;flex-direction:column;justify-content:space-between;gap:12px}
-.abre-meta{position:relative;z-index:2;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--cobre-claro);font-weight:500}
+.abre-meta{position:relative;z-index:2;font-size:.98rem;color:var(--cobre-claro)}
 .abre-conteudo{position:relative;z-index:2;margin-block:auto;padding-block:14px}
 .abre h1{font-size:clamp(2.4rem,1.25rem + 5.2vw,4.9rem);line-height:1.05;max-width:11.5em;letter-spacing:-.012em}
 .abre p.lead{margin-top:14px;max-width:35em;color:#EBDCCF;font-size:1.02rem;line-height:1.55}
@@ -110,24 +110,25 @@ a{color:inherit} button{font:inherit;color:inherit}
 .lista input:checked~.petala::after{content:"Escolhido"}
 .lista label:has(input:focus-visible),.quando label:has(input:focus-visible) span{outline:2px solid var(--cafe);outline-offset:2px}
 
-.pedido{background:var(--leite);padding:26px 22px 24px;scroll-margin-top:86px;align-self:start}
+.pedido{scroll-margin-top:86px;align-self:start}
 .pedido-topo{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
 .pedido-titulo{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.pedido h3{font-size:1.6rem}
+.pedido h3{font-size:1.75rem}
 .cont-badge{font-size:.88rem;color:var(--fumo);white-space:nowrap}
 .limpar{border:0;background:transparent;color:var(--fumo);font-size:.88rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 0}
 .limpar[hidden]{display:none}
 .quando{margin-top:18px}
 .quando legend{font-size:.96rem;color:var(--tinta);padding:0;margin-bottom:10px}
-.quando div{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--linha)}
-.quando label+label{border-left:1px solid var(--linha)}
+.quando div{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid #BFA085}
+.quando label+label{border-left:1px solid #D0B396}
 .quando span{display:grid;place-items:center;min-height:46px;font-size:.9rem;cursor:pointer;transition:background-color .15s ease,color .15s ease}
-@media (max-width:350px){.abas{gap:8px} .abas button{font-size:.92rem} .quando span{font-size:.8rem} .pedido{padding-inline:16px}}
+@media (max-width:350px){.abas{gap:8px} .abas button{font-size:.92rem} .quando span{font-size:.8rem} }
 .quando input:checked+span{background:var(--cafe);color:var(--leite)}
-.msg-rotulo{margin-top:22px;font-size:.96rem;color:var(--tinta)}
-.msg{margin-top:9px;background:#E3EEDD;border-radius:12px 12px 3px 12px;padding:13px 15px;white-space:pre-line;font-size:.96rem;line-height:1.5;overflow-wrap:anywhere;transition:background-color .25s ease}
-.msg.pulso{background:#D5EBC9}
-.pedido .bt{width:100%;margin-top:16px}
+.msg-rotulo{margin-top:26px;font-size:.96rem;color:var(--tinta)}
+.msg{position:relative;margin:10px 0 0;background:var(--leite);border-radius:18px 18px 0 18px;padding:20px 22px 22px;white-space:pre-line;font:400 1.2rem/1.5 var(--titulo);color:var(--tinta);overflow-wrap:anywhere;transition:background-color .25s ease}
+.msg::after{content:"";position:absolute;right:0;top:calc(100% - 1px);width:20px;height:16px;background:inherit;clip-path:path("M0 0H20V16C18 8 11 2 0 0Z")}
+.msg.pulso{background:#E3EEDD}
+.pedido .bt{width:100%;margin-top:30px}
 .pedido .obs{font-size:.88rem;color:var(--fumo);margin-top:10px}
 
 /* Barra fixa mobile — 1 linha reta */
@@ -136,37 +137,16 @@ a{color:inherit} button{font:inherit;color:inherit}
 .barra span{font-size:.9rem;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .barra .bt{min-height:42px;padding:8px 15px;font-size:.86rem;white-space:nowrap;flex:none}
 
-/* HORÁRIOS — dias clicáveis + detalhe do dia selecionado */
-.hora{padding-block:48px}
-.hora .faixa{display:grid;gap:24px}
-.hora p.hora-lead{margin-top:10px;color:var(--fumo);max-width:34em;font-size:.98rem}
-.hora-painel{background:#F8F2EA;border:1px solid #E5D6C5;border-radius:4px;overflow:hidden}
-.hora-status{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;background:var(--cafe);color:var(--leite);font-size:.88rem}
-.hora-status-txt{display:flex;align-items:center;gap:8px;font-weight:500}
-.hora-status-txt::before{content:"";width:8px;height:8px;border-radius:50%;background:#C9A58A;flex:none}
-.hora-status.aberto .hora-status-txt::before{background:#8FCB9F}
-.hora-dias-wrap{padding:12px 14px;border-bottom:1px solid #E5D6C5;background:#F3E9DC}
-.hora-dias-dica{font-size:.74rem;color:var(--fumo);margin-bottom:8px;display:block}
-.hora-dias-mini{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
-.dia-pill{position:relative;border:1px solid #DFCCB7;text-align:center;font-size:.74rem;font-weight:600;letter-spacing:.04em;padding:9px 2px;border-radius:4px;color:var(--tinta);background:var(--leite);cursor:pointer;transition:background-color .15s ease,color .15s ease,border-color .15s ease}
-.dia-pill:hover{border-color:var(--cobre)}
-.dia-pill.fechado{color:var(--fumo);background:rgba(255,253,250,.55)}
-.dia-pill.hoje::after{content:"";position:absolute;bottom:3px;left:50%;transform:translateX(-50%);width:4px;height:4px;border-radius:50%;background:var(--cobre)}
-.dia-pill[aria-pressed="true"]{background:var(--cafe);color:var(--cobre-claro);border-color:var(--cafe)}
-.dia-pill[aria-pressed="true"].hoje::after{background:#8FCB9F}
-.hora-detalhe{padding:20px 18px;background:var(--leite);border-left:3px solid var(--cobre)}
-.hora-detalhe.off{border-left-color:#CBB6A0;background:#FAF5EE}
-.hora-det-topo{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.hora-det-dia{display:flex;align-items:center;gap:8px}
-.hora-det-dia b{font-family:var(--titulo);font-size:1.35rem;font-weight:400;color:var(--tinta);line-height:1.1}
-.hora-det-badge{font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:2px;background:#EFE4D7;color:var(--cafe)}
-.hora-det-badge.hoje{background:#E3EEDD;color:var(--folha)}
-.hora-det-badge[hidden]{display:none}
-.hora-det-faixa{font-family:var(--texto);font-variant-numeric:tabular-nums;font-weight:600;font-size:1.22rem;color:var(--cafe);white-space:nowrap}
-.hora-detalhe.off .hora-det-faixa{color:var(--fumo);font-size:1.2rem}
-.hora-det-desc{margin-top:8px;font-size:.9rem;color:var(--fumo);line-height:1.45}
-.hora-resumo{display:flex;flex-wrap:wrap;gap:6px 16px;padding:11px 18px;border-top:1px solid #E5D6C5;background:#F8F2EA;font-size:.8rem;color:var(--fumo)}
-.hora-resumo strong{color:var(--tinta);font-weight:600}
+/* HORÁRIOS: a semana inteira em três linhas, com a pétala marcando hoje */
+.hora{padding-block:56px}
+.hora .faixa{display:grid;gap:30px}
+.hora p.hora-lead{margin-top:12px;color:var(--fumo);max-width:32em}
+.semana li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:baseline;padding:17px 0;border-top:1px solid var(--linha);font:400 1.3rem/1.25 var(--titulo)}
+.semana li:last-child{border-bottom:1px solid var(--linha)}
+.semana .off{color:var(--fumo)}
+.semana small{display:none;grid-column:1/-1;font:500 .94rem/1.4 var(--texto);color:var(--folha)}
+.semana .hoje small{display:flex;align-items:center;gap:8px}
+.semana small svg{width:11px;height:16px;flex:none} .semana small path{fill:var(--folha)}
 
 /* Espaço */
 .lugar{background:var(--cafe);color:var(--leite);padding-block:48px}
@@ -185,32 +165,18 @@ a{color:inherit} button{font:inherit;color:inherit}
 .vozes-nota{font-size:.92rem;color:var(--fumo)}
 .vozes-nota strong{color:var(--tinta)}
 .vozes-nota a{color:var(--cobre-texto);font-weight:600;text-underline-offset:3px;margin-left:6px}
-.voz-palco{padding-top:22px}
-.voz-item{display:none}
-.voz-item.ativo{display:block}
-.voz-item blockquote{font-family:var(--titulo);font-size:clamp(1.3rem,1.05rem + 1.1vw,1.95rem);line-height:1.32;color:var(--tinta);max-width:34ch}
-.voz-item footer{background:transparent;color:var(--fumo);padding:14px 0 0;font-size:.9rem}
+.voz-palco{display:grid;gap:34px;padding-top:30px}
+.voz-item blockquote{font-family:var(--titulo);font-size:clamp(1.28rem,1.1rem + .7vw,1.6rem);line-height:1.36;color:var(--tinta);text-wrap:pretty}
+.voz-item footer{padding:12px 0 0;color:var(--fumo);font-size:.95rem}
 .voz-item cite{font-style:normal;font-weight:600;color:var(--tinta)}
-.voz-nav{display:flex;align-items:center;justify-content:space-between;margin-top:22px;padding-top:16px;border-top:1px solid #EDE0D2}
-.voz-cont{font-family:var(--texto);font-variant-numeric:tabular-nums;font-weight:600;font-size:.92rem;color:var(--fumo);letter-spacing:.08em}
-.voz-botoes{display:flex;gap:8px}
-.voz-bt{width:44px;height:44px;border-radius:4px;border:1.5px solid var(--linha);background:transparent;color:var(--tinta);display:grid;place-items:center;cursor:pointer;transition:background-color .15s ease,border-color .15s ease,color .15s ease}
-.voz-bt:hover{background:var(--cafe);border-color:var(--cafe);color:var(--leite)}
-.voz-bt svg{width:18px;height:18px}
 
-/* Antes de vir — blocos arquitetônicos com filete cobre e ícones */
-.antes{padding-block:48px}
-.antes-sub{margin-top:8px;color:var(--fumo);font-size:.96rem;max-width:38em}
-.antes dl{margin-top:22px;display:grid;gap:12px}
-.antes-item{background:#F8F2EA;border:1px solid #E5D6C5;border-left:3px solid var(--cobre);border-radius:4px;padding:16px 18px}
-.antes-item.destaque{background:#F2E6D8;border-left-color:var(--cafe)}
-.antes-topo{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
-.antes-ico{width:20px;height:20px;color:var(--cobre)}
-.antes-item.destaque .antes-ico{color:var(--cafe)}
-.antes-num{font-family:var(--texto);font-variant-numeric:tabular-nums;font-weight:600;font-size:.82rem;letter-spacing:.1em;color:var(--cobre-texto)}
-.antes-item.destaque .antes-num{color:var(--cafe)}
-.antes dt{font:400 1.2rem/1.2 var(--titulo);color:var(--tinta)}
-.antes dd{margin-top:6px;color:var(--fumo);font-size:.93rem;line-height:1.48}
+/* Antes de vir: pergunta de um lado, resposta do outro */
+.antes{padding-block:56px}
+.antes dl{margin-top:26px}
+.antes-item{padding:20px 0;border-top:1px solid var(--linha)}
+.antes-item:last-child{border-bottom:1px solid var(--linha)}
+.antes dt{font:400 1.4rem/1.2 var(--titulo);color:var(--tinta)}
+.antes dd{margin-top:7px;color:var(--fumo);max-width:38em}
 
 /* Onde fica */
 .onde{background:var(--areia);padding-block:48px}
@@ -245,13 +211,15 @@ footer.rodape p{max-width:48em;line-height:1.55}
   .monte{padding-block:68px 74px}
   .mesa{grid-template-columns:1.35fr 1fr;gap:64px}
   .abas{justify-content:flex-start;gap:34px} .abas button{font-size:1.25rem}
-  .pedido{position:sticky;top:114px;padding:30px 28px}
+  .pedido{position:sticky;top:120px;padding-top:6px}
   .barra{display:none}
   .hora,.lugar,.vozes,.antes,.onde{padding-block:68px}
   .hora .faixa,.onde .faixa{grid-template-columns:1fr 1.18fr;gap:52px;align-items:center}
   .fotos{grid-template-columns:1.7fr 1fr 1fr;gap:12px}
   .fotos div,.fotos div:first-child{grid-column:auto;min-height:280px}
-  .antes dl{grid-template-columns:1fr 1fr;gap:16px}
+  .antes-item{display:grid;grid-template-columns:1fr 1.5fr;gap:52px;padding:24px 0;align-items:baseline} .antes dt{font-size:1.6rem} .antes dd{margin:0}
+  .voz-palco{grid-template-columns:1fr 1fr;gap:64px;padding-top:38px}
+  .semana li{font-size:1.5rem;padding:21px 0}
   .mapa-wrap,.mapa-wrap iframe{height:360px}
   footer.rodape{padding-bottom:40px}
 }
@@ -329,33 +297,13 @@ footer.rodape p{max-width:48em;line-height:1.55}
 <section class="hora" id="horarios"><div class="faixa">
   <div>
     <h2>Aberto até as&nbsp;21h, para caber depois do trabalho</h2>
-    <p class="hora-lead">Atendimento com hora marcada no Centro de Amparo — das 7h30 às 21h durante a semana, e também aos sábados.</p>
+    <p class="hora-lead">Sempre com hora marcada, no Centro de Amparo.</p>
   </div>
-  <div class="hora-painel">
-    <div class="hora-status" id="hora-status">
-      <span class="hora-status-txt" id="hora-status-txt">Carregando horário…</span>
-      <span id="hora-hoje-nome"></span>
-    </div>
-    <div class="hora-dias-wrap">
-      <span class="hora-dias-dica">Toque em um dia para consultar o horário:</span>
-      <div class="hora-dias-mini" id="hora-dias-mini" role="group" aria-label="Selecionar dia da semana"></div>
-    </div>
-    <div class="hora-detalhe" id="hora-detalhe" aria-live="polite">
-      <div class="hora-det-topo">
-        <div class="hora-det-dia">
-          <b id="hora-det-nome"></b>
-          <span class="hora-det-badge" id="hora-det-badge" hidden></span>
-        </div>
-        <span class="hora-det-faixa" id="hora-det-faixa"></span>
-      </div>
-      <p class="hora-det-desc" id="hora-det-desc"></p>
-    </div>
-    <div class="hora-resumo">
-      <span><strong>Seg–Sex:</strong> 07h30 às 21h</span>
-      <span><strong>Sáb:</strong> 07h30 às 16h</span>
-      <span><strong>Dom:</strong> Fechado</span>
-    </div>
-  </div>
+  <ul class="semana">
+    <li data-dias="12345"><span>Segunda a sexta</span><span>7h30 às 21h</span><small></small></li>
+    <li data-dias="6"><span>Sábado</span><span>7h30 às 16h</span><small></small></li>
+    <li class="off" data-dias="0"><span>Domingo</span><span>Fechado</span><small></small></li>
+  </ul>
 </div></section>
 
 <section class="lugar" id="espaco"><div class="faixa">
@@ -373,62 +321,34 @@ footer.rodape p{max-width:48em;line-height:1.55}
     <h2>Quem passa por aqui, recomenda</h2>
     <p class="vozes-nota"><strong>4,9 ★</strong> · 32 avaliações no Google <a href="https://maps.google.com/maps?cid=684108382388020150" target="_blank" rel="noopener">Ver todas</a></p>
   </div>
-  <div class="voz-palco" id="vozes" aria-live="polite">
-    <article class="voz-item ativo">
+  <div class="voz-palco">
+    <article class="voz-item">
       <blockquote>“Profissional maravilhosa! Faço bronze e massagem com ela faz anos. Além de muito competente e dedicada, transmite carinho, cuidado e confiança em cada atendimento.”</blockquote>
-      <footer><cite>Luciana Siqueira</cite> · Avaliação no Google</footer>
+      <footer><cite>Luciana Siqueira</cite>, no Google</footer>
     </article>
     <article class="voz-item">
       <blockquote>“A Mari é uma pessoa excepcional! Atendimento maravilhoso. O bronze é divino, sem contar na limpeza de pele — a melhor que já fiz na vida!”</blockquote>
-      <footer><cite>Michele Caroline M.</cite> · Avaliação no Google</footer>
+      <footer><cite>Michele Caroline M.</cite>, no Google</footer>
     </article>
-  </div>
-  <div class="voz-nav">
-    <span class="voz-cont" id="voz-cont">01 / 02</span>
-    <div class="voz-botoes">
-      <button type="button" class="voz-bt" id="voz-ant" aria-label="Avaliação anterior">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
-      </button>
-      <button type="button" class="voz-bt" id="voz-prox" aria-label="Próxima avaliação">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </button>
-    </div>
   </div>
 </div></section>
 
 <section class="antes"><div class="faixa">
   <h2>Antes de vir</h2>
-  <p class="antes-sub">Quatro combinados simples para o seu momento aqui ser tranquilo do início ao fim.</p>
   <dl>
     <div class="antes-item">
-      <div class="antes-topo">
-        <svg class="antes-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg>
-        <span class="antes-num">01</span>
-      </div>
       <dt>Precisa remarcar?</dt>
       <dd>Avise pelo WhatsApp com antecedência para que possamos liberar o horário a outra pessoa.</dd>
     </div>
     <div class="antes-item">
-      <div class="antes-topo">
-        <svg class="antes-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
-        <span class="antes-num">02</span>
-      </div>
       <dt>Venha sem acompanhante</dt>
       <dd>Isso preserva o conforto e a privacidade do atendimento. Se tiver uma necessidade específica, converse antes.</dd>
     </div>
     <div class="antes-item">
-      <div class="antes-topo">
-        <svg class="antes-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-        <span class="antes-num">03</span>
-      </div>
       <dt>Chegue no horário</dt>
       <dd>Assim você aproveita toda a sessão com calma. Em caso de atraso, mande uma mensagem para verificarmos a disponibilidade.</dd>
     </div>
-    <div class="antes-item destaque">
-      <div class="antes-topo">
-        <svg class="antes-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
-        <span class="antes-num">04</span>
-      </div>
+    <div class="antes-item">
       <dt>Faltou sem avisar?</dt>
       <dd>Em caso de ausência sem aviso prévio, a sessão é considerada realizada, pois o horário ficou reservado exclusivamente para você.</dd>
     </div>
@@ -622,10 +542,6 @@ document.querySelectorAll('a[href^="#"]').forEach(function (link) {
 /* Horários e "aberto agora", sempre no fuso de Amparo + seleção interativa por dia */
 var sp = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo" }));
 var hoje = sp.getDay(), agora = sp.getHours() + sp.getMinutes() / 60;
-var nomesDias = ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado"];
-var nomesCurtos = ["Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado"];
-var siglas = [[1,"SEG"],[2,"TER"],[3,"QUA"],[4,"QUI"],[5,"SEX"],[6,"SÁB"],[0,"DOM"]];
-function h(n) { return (n < 10 ? "0" : "") + Math.floor(n) + "h" + (n % 1 ? "30" : ""); }
 function hSimples(n) { return Math.floor(n) + "h" + (n % 1 ? "30" : ""); }
 
 var hj = HORARIO[hoje], aberto = hj && agora >= hj[0] && agora < hj[1];
@@ -633,79 +549,12 @@ var statusTexto = aberto ? "Aberto até " + hSimples(hj[1]) : "Fechado agora";
 $("agora").textContent = statusTexto;
 $("agora").classList.toggle("aberto", !!aberto);
 
-$("hora-status").classList.toggle("aberto", !!aberto);
-$("hora-status-txt").textContent = aberto ? "Aberto agora · até as " + hSimples(hj[1]) : "Fechado no momento";
-$("hora-hoje-nome").textContent = "Hoje: " + nomesCurtos[hoje];
-
-var diaBotoes = {};
-function selecionarDia(diaIdx) {
-  siglas.forEach(function (pair) {
-    var b = diaBotoes[pair[0]];
-    if (b) b.setAttribute("aria-pressed", pair[0] === diaIdx ? "true" : "false");
-  });
-  var f = HORARIO[diaIdx];
-  var det = $("hora-detalhe");
-  det.classList.toggle("off", !f);
-  $("hora-det-nome").textContent = nomesDias[diaIdx];
-
-  var badge = $("hora-det-badge");
-  var amanha = (hoje + 1) % 7;
-  if (diaIdx === hoje) {
-    badge.textContent = "Hoje";
-    badge.className = "hora-det-badge hoje";
-    badge.hidden = false;
-  } else if (diaIdx === amanha) {
-    badge.textContent = "Amanhã";
-    badge.className = "hora-det-badge";
-    badge.hidden = false;
-  } else if (diaIdx >= 1 && diaIdx <= 5) {
-    badge.textContent = "Horário estendido";
-    badge.className = "hora-det-badge";
-    badge.hidden = false;
-  } else {
-    badge.hidden = true;
-  }
-
-  $("hora-det-faixa").textContent = f ? h(f[0]) + " às " + h(f[1]) : "Fechado";
-  $("hora-det-desc").textContent =
-    diaIdx === 0
-      ? "Descanso semanal. Retornamos segunda-feira às 07h30."
-      : diaIdx === 6
-        ? "Atendimento pela manhã e início da tarde, sempre com hora marcada."
-        : "Atendimento contínuo com hora marcada — ideal para encaixar antes ou depois do trabalho.";
-}
-
-siglas.forEach(function (pair) {
-  var dIdx = pair[0];
-  var cls = "dia-pill" + (dIdx === hoje ? " hoje" : "") + (dIdx === 0 ? " fechado" : "");
-  var btn = el("button", { type: "button", "class": cls, "aria-pressed": "false", "aria-label": "Ver horário de " + nomesDias[dIdx] }, pair[1]);
-  btn.addEventListener("click", function () { selecionarDia(dIdx); });
-  diaBotoes[dIdx] = btn;
-  $("hora-dias-mini").appendChild(btn);
+document.querySelectorAll(".semana li").forEach(function (li) {
+  if (li.getAttribute("data-dias").indexOf(hoje) < 0) return;
+  li.classList.add("hoje");
+  li.querySelector("small").innerHTML = '<svg viewBox="0 0 25 35" aria-hidden="true"><path d="M12.5 34C3 26 1 14 12.5 1C24 14 22 26 12.5 34Z"/></svg>' +
+    (aberto ? "Hoje, aberto agora" : hj && agora < hj[0] ? "Hoje, abre às " + hSimples(hj[0]) : hj ? "Hoje, já encerrado" : "Hoje");
 });
-selecionarDia(hoje);
-
-/* Leitor editorial de avaliações (01 / 04) + swipe */
-(function () {
-  var itens = [].slice.call(document.querySelectorAll("#vozes .voz-item"));
-  if (!itens.length) return;
-  var idx = 0;
-  function mostrar(n) {
-    idx = (n + itens.length) % itens.length;
-    itens.forEach(function (it, i) { it.classList.toggle("ativo", i === idx); });
-    $("voz-cont").textContent = "0" + (idx + 1) + " / 0" + itens.length;
-  }
-  $("voz-ant").addEventListener("click", function () { mostrar(idx - 1); });
-  $("voz-prox").addEventListener("click", function () { mostrar(idx + 1); });
-  var x0 = null, palco = $("vozes");
-  palco.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; }, { passive: true });
-  palco.addEventListener("touchend", function (e) {
-    if (x0 == null) return;
-    var dx = e.changedTouches[0].clientX - x0;
-    if (Math.abs(dx) > 40) mostrar(dx < 0 ? idx + 1 : idx - 1);
-    x0 = null;
-  }, { passive: true });
-})();
 
 abrir(0); atualizar(false);
 </script>
