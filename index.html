@@ -59,16 +59,16 @@ a{color:inherit} button{font:inherit;color:inherit}
 
 /* ABERTURA: ocupa 100% da primeira tela (100svh), sem vão morto acima da lótus */
 .abre{background:var(--cafe);color:var(--leite);position:relative;overflow:hidden}
-.abre .faixa{position:relative;min-height:calc(100svh - 62px);padding-top:clamp(28px,6svh,58px);display:flex;flex-direction:column;justify-content:space-between;gap:16px}
-.abre-conteudo{position:relative;z-index:2}
-.abre-meta{font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--cobre-claro);margin-bottom:12px;font-weight:500}
+.abre .faixa{position:relative;min-height:calc(100svh - 62px);padding-top:clamp(18px,3.2svh,36px);display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.abre-meta{position:relative;z-index:2;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--cobre-claro);font-weight:500}
+.abre-conteudo{position:relative;z-index:2;margin-block:auto;padding-block:14px}
 .abre h1{font-size:clamp(2.4rem,1.25rem + 5.2vw,4.9rem);line-height:1.05;max-width:11.5em;letter-spacing:-.012em}
 .abre p.lead{margin-top:14px;max-width:35em;color:#EBDCCF;font-size:1.02rem;line-height:1.55}
 .acoes{display:flex;flex-direction:column;gap:10px;margin-top:22px}
 .acoes .bt{width:100%}
 .abre-selo{margin-top:16px;font-size:.84rem;color:#D8C3B2;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
 .abre-selo strong{color:var(--cobre-claro);font-weight:600}
-.flor-wrap{display:flex;justify-content:center;align-items:flex-end;margin:auto -22px 0;padding-top:8px;overflow:hidden}
+.flor-wrap{display:flex;justify-content:center;align-items:flex-end;margin:0 -22px;padding-top:4px;overflow:hidden}
 .flor{display:block;flex:none;width:min(130%,820px);height:auto;margin-bottom:-2px}
 .flor path{stroke:var(--cobre);stroke-width:1.6;transform:rotate(var(--a))}
 .flor .p1{fill:#4A3229} .flor .p2{fill:#5F4134;stroke:#C98F69} .flor .p3{fill:#7C543F;stroke:var(--cobre-claro)}
@@ -287,8 +287,8 @@ footer.rodape p{max-width:48em;line-height:1.55}
 
 <main>
 <section class="abre" id="inicio"><div class="faixa">
+  <p class="abre-meta">Desde 2016 · Largo do Rosário, Amparo</p>
   <div class="abre-conteudo">
-    <p class="abre-meta">Desde 2016 · Largo do Rosário, Amparo</p>
     <h1>Cuidado que começa quando você se escuta.</h1>
     <p class="lead">Massagens, bronzeamento na cabine turbo, cílios, pele e corpo no Centro de Amparo. Escolha seus cuidados e envie o pedido pronto pelo WhatsApp.</p>
     <div class="acoes">
